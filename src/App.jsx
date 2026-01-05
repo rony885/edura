@@ -6,6 +6,8 @@ import PopupSearchBox from "./components/PopupSearchBox";
 import MobileMenu from "./components/MobileMenu/MobileMenu";
 import Header from "./components/Header/Header";
 import Home from "./pages/Home/Home";
+import Footer from "./components/Footer";
+import ScrollTop from "./components/ScrollTop";
 
 function App() {
   return (
@@ -19,6 +21,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
         </Routes>
+        <Footer />
+        <ScrollTop />
       </BrowserRouter>
     </div>
   );

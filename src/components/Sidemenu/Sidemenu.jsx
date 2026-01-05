@@ -1,5 +1,5 @@
-/* eslint-disable jsx-a11y/anchor-is-valid */
 import React from "react";
+import { Link } from "react-router-dom";
 
 const Sidemenu = () => {
   return (
@@ -13,16 +13,16 @@ const Sidemenu = () => {
           <div className="widget_shopping_cart_content">
             <ul className="woocommerce-mini-cart cart_list product_list_widget">
               <li className="woocommerce-mini-cart-item mini_cart_item">
-                <a href="#" className="remove remove_from_cart_button">
+                <Link to="#" className="remove remove_from_cart_button">
                   <i className="far fa-times"></i>
-                </a>
-                <a href="#">
+                </Link>
+                <Link to="#">
                   <img
-                    src="assets/img/product/product_thumb_1_1.jpg"
+                    src="/assets/img/product/product_thumb_1_1.jpg"
                     alt="Cart Imagee"
                   />
                   Plastic Book Bags
-                </a>
+                </Link>
                 <span className="quantity">
                   1 ×
                   <span className="woocommerce-Price-amount amount">
@@ -32,16 +32,16 @@ const Sidemenu = () => {
                 </span>
               </li>
               <li className="woocommerce-mini-cart-item mini_cart_item">
-                <a href="#" className="remove remove_from_cart_button">
+                <Link to="#" className="remove remove_from_cart_button">
                   <i className="far fa-times"></i>
-                </a>
-                <a href="#">
+                </Link>
+                <Link to="#">
                   <img
                     src="assets/img/product/product_thumb_1_2.jpg"
                     alt="Cart Imagee"
                   />
                   The Genie Mind
-                </a>
+                </Link>
                 <span className="quantity">
                   1 ×
                   <span className="woocommerce-Price-amount amount">
@@ -51,16 +51,16 @@ const Sidemenu = () => {
                 </span>
               </li>
               <li className="woocommerce-mini-cart-item mini_cart_item">
-                <a href="#" className="remove remove_from_cart_button">
+                <Link to="#" className="remove remove_from_cart_button">
                   <i className="far fa-times"></i>
-                </a>
-                <a href="#">
+                </Link>
+                <Link to="#">
                   <img
                     src="assets/img/product/product_thumb_1_3.jpg"
                     alt="Cart Imagee"
                   />
                   The Energy Book
-                </a>
+                </Link>
                 <span className="quantity">
                   1 ×
                   <span className="woocommerce-Price-amount amount">
@@ -70,16 +70,16 @@ const Sidemenu = () => {
                 </span>
               </li>
               <li className="woocommerce-mini-cart-item mini_cart_item">
-                <a href="#" className="remove remove_from_cart_button">
+                <Link to="#" className="remove remove_from_cart_button">
                   <i className="far fa-times"></i>
-                </a>
-                <a href="#">
+                </Link>
+                <Link to="#">
                   <img
                     src="assets/img/product/product_thumb_1_4.jpg"
                     alt="Cart Imagee"
                   />
                   Pencil Bag
-                </a>
+                </Link>
                 <span className="quantity">
                   1 ×
                   <span className="woocommerce-Price-amount amount">
@@ -89,16 +89,16 @@ const Sidemenu = () => {
                 </span>
               </li>
               <li className="woocommerce-mini-cart-item mini_cart_item">
-                <a href="#" className="remove remove_from_cart_button">
+                <Link to="#" className="remove remove_from_cart_button">
                   <i className="far fa-times"></i>
-                </a>
-                <a href="#">
+                </Link>
+                <Link to="#">
                   <img
-                    src="assets/img/product/product_thumb_1_5.jpg"
+                    src="/assets/img/product/product_thumb_1_5.jpg"
                     alt="Cart Imagee"
                   />
                   Sharpner
-                </a>
+                </Link>
                 <span className="quantity">
                   1 ×
                   <span className="woocommerce-Price-amount amount">
@@ -116,12 +116,12 @@ const Sidemenu = () => {
               </span>
             </p>
             <p className="woocommerce-mini-cart__buttons buttons">
-              <a href="cart.html" className="th-btn wc-forward">
+              <Link to="/cart" className="th-btn wc-forward">
                 View cart
-              </a>
-              <a href="checkout.html" className="th-btn checkout wc-forward">
+              </Link>
+              <Link to="/checkout" className="th-btn checkout wc-forward">
                 Checkout
-              </a>
+              </Link>
             </p>
           </div>
         </div>

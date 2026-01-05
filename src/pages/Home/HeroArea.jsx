@@ -42,7 +42,7 @@
 //                     data-ani-delay="0.6s"
 //                   >
 //                     Education can be thought of as the transmission of the
-//                     values and accumulated knowledge of a society. In this
+//                     values and accumulated knowledge of Link society. In this
 //                     sense, it is equivalent.
 //                   </p>
 //                   <div
@@ -50,9 +50,9 @@
 //                     data-ani="slideinleft"
 //                     data-ani-delay="0.8s"
 //                   >
-//                     <a href="contact.html" className="th-btn style3">
+//                     <Link to="contact" className="th-btn style3">
 //                       Get Started<i className="fas fa-arrow-right ms-2"></i>
-//                     </a>
+//                     </Link>
 //                   </div>
 //                 </div>
 //               </div>
@@ -116,7 +116,7 @@
 //                     data-ani="slideinleft"
 //                     data-ani-delay="0.6s"
 //                   >
-//                     Education can be thought of as the transmission of a
+//                     Education can be thought of as the transmission of Link
 //                     societys values and accumulated knowledge. In this sense, it
 //                     is equivalent.
 //                   </p>
@@ -125,9 +125,9 @@
 //                     data-ani="slideinleft"
 //                     data-ani-delay="0.8s"
 //                   >
-//                     <a href="contact.html" className="th-btn style3">
+//                     <Link to="contact" className="th-btn style3">
 //                       Get Started<i className="fas fa-arrow-right ms-2"></i>
-//                     </a>
+//                     </Link>
 //                   </div>
 //                 </div>
 //               </div>
@@ -192,7 +192,7 @@
 //                     data-ani-delay="0.6s"
 //                   >
 //                     Education can be thought of as the transmission of the
-//                     values and accumulated knowledge of a society. In this
+//                     values and accumulated knowledge of Link society. In this
 //                     sense, it is equivalent.
 //                   </p>
 //                   <div
@@ -200,9 +200,9 @@
 //                     data-ani="slideinleft"
 //                     data-ani-delay="0.8s"
 //                   >
-//                     <a href="contact.html" className="th-btn style3">
+//                     <Link to="contact" className="th-btn style3">
 //                       Get Started<i className="fas fa-arrow-right ms-2"></i>
-//                     </a>
+//                     </Link>
 //                   </div>
 //                 </div>
 //               </div>
@@ -249,12 +249,13 @@ import { Autoplay, EffectFade, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/effect-fade";
 import "swiper/css/pagination";
+import { Link } from "react-router-dom";
 
 const HeroArea = () => {
   const slides = [
     {
-      bg: "assets/img/hero/hero_bg_1_1.jpg",
-      thumb: "assets/img/hero/hero_thumb_1_1.jpg",
+      bg: "/assets/img/hero/hero_bg_1_1.jpg",
+      thumb: "/assets/img/hero/hero_thumb_1_1.jpg",
       title: (
         <>
           Education Is Create Better <span className="text-theme">Future.</span>
@@ -271,8 +272,8 @@ const HeroArea = () => {
       ),
     },
     {
-      bg: "assets/img/hero/hero_bg_1_3.jpg",
-      thumb: "assets/img/hero/hero_thumb_1_3.jpg",
+      bg: "/assets/img/hero/hero_bg_1_3.jpg",
+      thumb: "/assets/img/hero/hero_thumb_1_3.jpg",
       title: (
         <>
           The Worlds Best Online Education{" "}
@@ -318,15 +319,15 @@ const HeroArea = () => {
 
                       <p className="hero-text">
                         Education can be thought of as the transmission of the
-                        values and accumulated knowledge of a society. In this
-                        sense, it is equivalent.
+                        values and accumulated knowledge of Link society. In
+                        this sense, it is equivalent.
                       </p>
 
                       <div className="btn-group">
-                        <a href="contact.html" className="th-btn style3">
+                        <Link to="/contact" className="th-btn style3">
                           Get Started
                           <i className="fas fa-arrow-right ms-2"></i>
-                        </a>
+                        </Link>
                       </div>
                     </div>
                   </div>

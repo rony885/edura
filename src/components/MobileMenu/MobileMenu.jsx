@@ -1,5 +1,5 @@
-/* eslint-disable jsx-a11y/anchor-is-valid */
 import React from "react";
+import { Link } from "react-router-dom";
 
 const MobileMenu = () => {
   return (
@@ -9,272 +9,276 @@ const MobileMenu = () => {
           <i className="fal fa-times"></i>
         </button>
         <div className="mobile-logo">
-          <a href="index-2.html">
-            <img src="assets/img/logo.svg" alt="Edura" />
-          </a>
+          <Link to="/">
+            <img src="/assets/img/logo.svg" alt="Edura" />
+          </Link>
         </div>
         <div className="th-mobile-menu">
           <ul>
             <li className="menu-item-has-children">
-              <a href="index-2.html">Home</a>
+              <Link to="/">Home</Link>
               <ul className="sub-menu">
                 <li className="menu-item-has-children">
-                  <a href="#">Multipage</a>
+                  <Link to="#">Multipage</Link>
                   <ul className="sub-menu">
                     <li>
-                      <a href="index-2.html">Home University</a>
+                      <Link to="/">Home University</Link>
                     </li>
                     <li>
-                      <a href="home-2.html">Home Online Education</a>
+                      <Link to="home-2.html">Home Online Education</Link>
                     </li>
                     <li>
-                      <a href="home-3.html">Home University Admission</a>
+                      <Link to="home-3.html">Home University Admission</Link>
                     </li>
                     <li>
-                      <a href="home-4.html">Home Digital Education</a>
+                      <Link to="home-4.html">Home Digital Education</Link>
                     </li>
                     <li>
-                      <a href="home-5.html">
+                      <Link to="home-5.html">
                         Home Academy <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-6.html">
+                      <Link to="home-6.html">
                         Home Online Training
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-7.html">
+                      <Link to="home-7.html">
                         Home Online Mentors
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-8.html">
+                      <Link to="home-8.html">
                         Home Online Courses
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-9.html">
+                      <Link to="home-9.html">
                         Home Kindergarten <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-10.html">
+                      <Link to="home-10.html">
                         Home University <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-11.html">
+                      <Link to="home-11.html">
                         Online Education <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-12.html">
+                      <Link to="home-12.html">
                         Online Instructor <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-13.html">
+                      <Link to="home-13.html">
                         Skill Development <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-14.html">
+                      <Link to="home-14.html">
                         Home Trainer <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home-15.html">
+                      <Link to="home-15.html">
                         Home Admission <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </li>
                 <li className="menu-item-has-children">
-                  <a href="#">Onepage</a>
+                  <Link to="#">Onepage</Link>
                   <ul className="sub-menu">
                     <li>
-                      <a href="home1-onepage.html">University Onepage</a>
+                      <Link to="home1-onepage.html">University Onepage</Link>
                     </li>
                     <li>
-                      <a href="home2-onepage.html">Online Education Onepage</a>
+                      <Link to="home2-onepage.html">
+                        Online Education Onepage
+                      </Link>
                     </li>
                     <li>
-                      <a href="home3-onepage.html">
+                      <Link to="home3-onepage.html">
                         University Admission Onepage
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home4-onepage.html">Digital Education Onepage</a>
+                      <Link to="home4-onepage.html">
+                        Digital Education Onepage
+                      </Link>
                     </li>
                     <li>
-                      <a href="home5-onepage.html">
+                      <Link to="home5-onepage.html">
                         Academy Onepage <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home6-onepage.html">
+                      <Link to="home6-onepage.html">
                         Online Training Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home7-onepage.html">
+                      <Link to="home7-onepage.html">
                         Online Mentors Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home8-onepage.html">
+                      <Link to="home8-onepage.html">
                         Online Courses Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home9-onepage.html">
+                      <Link to="home9-onepage.html">
                         Kindergarten Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home10-onepage.html">
+                      <Link to="home10-onepage.html">
                         University Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home11-onepage.html">
+                      <Link to="home11-onepage.html">
                         Online Education Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home12-onepage.html">
+                      <Link to="home12-onepage.html">
                         Online Instructor Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home13-onepage.html">
+                      <Link to="home13-onepage.html">
                         Skill Development Onepage
                         <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home14-onepage.html">
+                      <Link to="home14-onepage.html">
                         Trainer Onepage <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="home15-onepage.html">
+                      <Link to="home15-onepage.html">
                         Admission Onepage <span className="new-label">New</span>
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </li>
                 <li className="menu-item-has-children">
-                  <a href="#">RTL</a>
+                  <Link to="#">RTL</Link>
                   <ul className="sub-menu">
                     <li>
-                      <a href="home1-rtl.html">University RTL</a>
+                      <Link to="home1-rtl.html">University RTL</Link>
                     </li>
                     <li>
-                      <a href="home2-rtl.html">Online Education RTL</a>
+                      <Link to="home2-rtl.html">Online Education RTL</Link>
                     </li>
                     <li>
-                      <a href="home3-rtl.html">University Admission RTL</a>
+                      <Link to="home3-rtl.html">University Admission RTL</Link>
                     </li>
                     <li>
-                      <a href="home4-rtl.html">Digital Education RTL</a>
+                      <Link to="home4-rtl.html">Digital Education RTL</Link>
                     </li>
                   </ul>
                 </li>
               </ul>
             </li>
             <li className="menu-item-has-children">
-              <a href="#">Courses</a>
+              <Link to="#">Courses</Link>
               <ul className="sub-menu">
                 <li>
-                  <a href="course.html">Courses With Sidebar</a>
+                  <Link to="course.html">Courses With Sidebar</Link>
                 </li>
                 <li>
-                  <a href="course-2.html">Courses Without Sidebar</a>
+                  <Link to="course-2.html">Courses Without Sidebar</Link>
                 </li>
                 <li>
-                  <a href="course-3.html">Courses Videos</a>
+                  <Link to="course-3.html">Courses Videos</Link>
                 </li>
                 <li>
-                  <a href="course-details.html">Course Details</a>
+                  <Link to="course-details.html">Course Details</Link>
                 </li>
               </ul>
             </li>
             <li className="menu-item-has-children">
-              <a href="#">Teachers</a>
+              <Link to="#">Teachers</Link>
               <ul className="sub-menu">
                 <li>
-                  <a href="team.html">Instructors</a>
+                  <Link to="team.html">Instructors</Link>
                 </li>
                 <li>
-                  <a href="team-details.html">Instructors Details</a>
+                  <Link to="team-details.html">Instructors Details</Link>
                 </li>
               </ul>
             </li>
             <li className="menu-item-has-children">
-              <a href="#">Pages</a>
+              <Link to="#">Pages</Link>
               <ul className="sub-menu">
                 <li>
-                  <a href="about.html">About Us</a>
+                  <Link to="about.html">About Us</Link>
                 </li>
                 <li className="menu-item-has-children">
-                  <a href="#">Shop</a>
+                  <Link to="#">Shop</Link>
                   <ul className="sub-menu">
                     <li>
-                      <a href="shop.html">Shop</a>
+                      <Link to="shop.html">Shop</Link>
                     </li>
                     <li>
-                      <a href="shop-details.html">Shop Details</a>
+                      <Link to="shop-details.html">Shop Details</Link>
                     </li>
                     <li>
-                      <a href="cart.html">Cart Page</a>
+                      <Link to="cart.html">Cart Page</Link>
                     </li>
                     <li>
-                      <a href="checkout.html">Checkout</a>
+                      <Link to="checkout.html">Checkout</Link>
                     </li>
                     <li>
-                      <a href="wishlist.html">Wishlist</a>
+                      <Link to="wishlist.html">Wishlist</Link>
                     </li>
                   </ul>
                 </li>
                 <li>
-                  <a href="event.html">Events</a>
+                  <Link to="event.html">Events</Link>
                 </li>
                 <li>
-                  <a href="event-details.html">Event Details</a>
+                  <Link to="event-details.html">Event Details</Link>
                 </li>
                 <li>
-                  <a href="gallery.html">Gallery</a>
+                  <Link to="gallery.html">Gallery</Link>
                 </li>
                 <li>
-                  <a href="error.html">Error Page</a>
+                  <Link to="error.html">Error Page</Link>
                 </li>
               </ul>
             </li>
             <li className="menu-item-has-children">
-              <a href="#">Blog</a>
+              <Link to="#">Blog</Link>
               <ul className="sub-menu">
                 <li>
-                  <a href="blog.html">Blog</a>
+                  <Link to="blog.html">Blog</Link>
                 </li>
                 <li>
-                  <a href="blog-details.html">Blog Details</a>
+                  <Link to="blog-details.html">Blog Details</Link>
                 </li>
               </ul>
             </li>
             <li>
-              <a href="contact.html">Contact</a>
+              <Link to="contact.html">Contact</Link>
             </li>
           </ul>
         </div>
