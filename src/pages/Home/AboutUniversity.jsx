@@ -16,7 +16,9 @@ const AboutUniversity = () => {
               </div>
               <div
                 className="about-grid"
-                data-bg-src="assets/img/normal/about_1_3.png"
+                style={{
+                  backgroundImage: "url('/assets/img/normal/about_1_3.png')",
+                }}
               >
                 <h3 className="about-grid_year">
                   <span className="counter-number">10</span>k

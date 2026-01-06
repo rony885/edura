@@ -7,6 +7,10 @@ import GetOnlineCourses from "./GetOnlineCourses";
 import WhyChooseUs from "./WhyChooseUs";
 import Offer from "./Offer";
 import Team from "./Team";
+import FeaturedEvents from "./FetauredEvents";
+import TrustedPartners from "./TrustedPartners";
+import Testimonials from "./Testimonials";
+import Blog from "./Blog";
 
 const Home = () => {
   return (
@@ -19,6 +23,10 @@ const Home = () => {
       <WhyChooseUs />
       <Offer />
       <Team />
+      {/* <FeaturedEvents /> */}
+      <TrustedPartners />
+      <Testimonials />
+      <Blog />
     </div>
   );
 };

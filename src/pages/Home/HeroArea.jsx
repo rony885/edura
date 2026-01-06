@@ -363,3 +363,5 @@ const HeroArea = () => {
 };
 
 export default HeroArea;
+
+
