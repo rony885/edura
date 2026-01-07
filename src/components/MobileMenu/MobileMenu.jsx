@@ -44,8 +44,8 @@ const MobileMenu = ({ closeMenu, menuOpen }) => {
               </li>
 
               <li>
-                <NavLink to="/pages" onClick={closeMenu}>
-                  Pages
+                <NavLink to="/gallery" onClick={closeMenu}>
+                  Gallery
                 </NavLink>
               </li>
 

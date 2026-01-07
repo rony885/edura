@@ -73,33 +73,6 @@ const Header = ({ toggleMenu }) => {
                 <div className="col-auto">
                   <div className="row">
                     <div className="col-auto">
-                      {/* <nav className="main-menu d-none d-lg-inline-block">
-                        <ul>
-                          <li className={isActive("/") ? "active" : ""}>
-                            <Link to="/">Home</Link>
-                          </li>
-
-                          <li className={isActive("/about") ? "active" : ""}>
-                            <Link to="/about">About</Link>
-                          </li>
-
-                          <li className={isActive("/courses") ? "active" : ""}>
-                            <Link to="/courses">Courses</Link>
-                          </li>
-
-                          <li className={isActive("/teachers") ? "active" : ""}>
-                            <Link to="/teachers">Teachers</Link>
-                          </li>
-
-                          <li className={isActive("/pages") ? "active" : ""}>
-                            <Link to="/pages">Pages</Link>
-                          </li>
-
-                          <li className={isActive("/contact") ? "active" : ""}>
-                            <Link to="/contact">Contact</Link>
-                          </li>
-                        </ul>
-                      </nav> */}
                       <nav className="main-menu d-none d-lg-inline-block">
                         <ul>
                           <li>
@@ -121,7 +94,7 @@ const Header = ({ toggleMenu }) => {
                           </li>
 
                           <li>
-                            <NavLink to="/pages">Pages</NavLink>
+                            <NavLink to="/gallery">Gallery</NavLink>
                           </li>
 
                           <li>
