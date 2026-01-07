@@ -14,11 +14,13 @@ const Header = ({ toggleMenu }) => {
                   <ul>
                     <li>
                       <i className="far fa-phone"></i>
-                      <Link to="tel:+11156456825">+111 (564) 568 25</Link>
+                      <Link to="tel:01316934733">০১৩১৬৯৩৪৭৩৩</Link>
                     </li>
                     <li className="d-none d-xl-inline-block">
                       <i className="far fa-envelope"></i>
-                      <Link to="mailto:info@Edura.com">info@edura.com</Link>
+                      <Link to="mailto:info@aimcoachingcentre.com">
+                        info@aimcoachingcentre.com
+                      </Link>
                     </li>
                     <li>
                       <i className="far fa-clock"></i>Mon - Sat: 8:00 - 15:00
@@ -66,7 +68,12 @@ const Header = ({ toggleMenu }) => {
                 <div className="col-auto">
                   <div className="header-logo">
                     <Link to="/">
-                      <img src="/assets/img/logo.svg" alt="Edura" />
+                      {/* <img src="/assets/img/logo.svg" alt="Edura" /> */}
+                      <img
+                        src="/assets/img/Amin cc logo.jpeg"
+                        alt="Amin CC"
+                        style={{ width: "182px", height: "44px" }}
+                      />
                     </Link>
                   </div>
                 </div>
@@ -90,7 +97,7 @@ const Header = ({ toggleMenu }) => {
                           </li>
 
                           <li>
-                            <NavLink to="/teachers">Teachers</NavLink>
+                            <NavLink to="/instructors">Instructors</NavLink>
                           </li>
 
                           <li>

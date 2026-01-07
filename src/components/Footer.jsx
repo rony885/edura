@@ -248,8 +248,8 @@ const Footer = () => {
               </div>
               <div className="media-body">
                 <p className="footer-contact_text">Call us any time:</p>
-                <Link to="tel:+256214203215" className="footer-contact_link">
-                  +256 214 203 215
+                <Link to="tel:01316934733" className="footer-contact_link">
+                  ০১৩১৬৯৩৪৭৩৩
                 </Link>
               </div>
             </div>
@@ -263,10 +263,10 @@ const Footer = () => {
               <div className="media-body">
                 <p className="footer-contact_text">Email us 24/7 hours:</p>
                 <Link
-                  to="mailto:info@edura.com"
+                  to="mailto:info@aimcoachingcentre.com"
                   className="footer-contact_link"
                 >
-                  info@edura.com
+                  info@aimcoachingcentre.com
                 </Link>
               </div>
             </div>
@@ -285,7 +285,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  147/I, Green Road, Dhaka
+                  বকুলতলা মোড়, খরমপট্টি, কিশোরগঞ্জ
                 </Link>
               </div>
             </div>

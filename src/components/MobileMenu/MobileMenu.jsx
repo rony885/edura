@@ -13,7 +13,12 @@ const MobileMenu = ({ closeMenu, menuOpen }) => {
 
           <div className="mobile-logo">
             <Link to="/" onClick={closeMenu}>
-              <img src="/assets/img/logo.svg" alt="Edura" />
+              {/* <img src="/assets/img/logo.svg" alt="Edura" /> */}
+              <img
+                src="/assets/img/Amin cc logo.jpeg"
+                alt="Amin CC"
+                style={{ width: "182px", height: "44px" }}
+              />
             </Link>
           </div>
 
@@ -38,8 +43,8 @@ const MobileMenu = ({ closeMenu, menuOpen }) => {
               </li>
 
               <li>
-                <NavLink to="/teachers" onClick={closeMenu}>
-                  Teachers
+                <NavLink to="/instructors" onClick={closeMenu}>
+                  Instructors
                 </NavLink>
               </li>
 

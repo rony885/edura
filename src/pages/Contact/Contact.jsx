@@ -311,9 +311,11 @@ const Contact = () => {
                       target="_blank"
                       rel="noreferrer"
                     >
-                      2690 Hiltona Street Victoria Road,
+                      {/* 2690 Hiltona Street Victoria Road, */}
+                      বকুলতলা মোড়, খরমপট্টি,
                       <br />
-                      New York, Canada
+                      {/* New York, Canada */}
+                      কিশোরগঞ্জ
                     </Link>
                   </div>
                 </div>
@@ -324,11 +326,8 @@ const Contact = () => {
                   </div>
                   <div className="media-body">
                     <p className="contact-feature_label">Phone Number</p>
-                    <Link
-                      to="tel:+011456586986"
-                      className="contact-feature_link"
-                    >
-                      Mobile: <span>(+65) - 48596 - 5789</span>
+                    <Link to="tel:01316934733" className="contact-feature_link">
+                      Mobile: <span>০১৩১৬৯৩৪৭৩৩</span>
                     </Link>
                     <Link
                       to="tel:+011456586986"
