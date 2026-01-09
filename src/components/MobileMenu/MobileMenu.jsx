@@ -17,7 +17,8 @@ const MobileMenu = ({ closeMenu, menuOpen }) => {
               <img
                 src="/assets/img/Amin cc logo.jpeg"
                 alt="Amin CC"
-                style={{ width: "182px", height: "44px" }}
+                style={{ width: "50px", height: "44px" }}
+                // style={{ width: "182px", height: "44px" }}
               />
             </Link>
           </div>

@@ -309,7 +309,12 @@ const Footer = () => {
                   <div className="th-widget-about">
                     <div className="about-logo">
                       <Link to="/">
-                        <img src="/assets/img/logo-white.svg" alt="Edura" />
+                        {/* <img src="/assets/img/logo-white.svg" alt="Edura" />  */}
+                        <img
+                          src="/assets/img/Amin cc logo.jpeg"
+                          alt="Edura"
+                          style={{ width: "60px", height: "44px" }}
+                        />
                       </Link>
                     </div>
                     <p className="about-text">

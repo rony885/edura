@@ -231,7 +231,7 @@
 
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination, Navigation, Autoplay } from "swiper/modules"; // ✅ import modules
+import { Navigation, Autoplay } from "swiper/modules"; // ✅ import modules
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
@@ -310,7 +310,7 @@ const Testimonials = () => {
 
         {/* Swiper Slider */}
         <Swiper
-          modules={[Pagination, Navigation, Autoplay]}
+          modules={[Navigation, Autoplay]}
           spaceBetween={30}
           slidesPerView={2}
           navigation={true} // Arrows

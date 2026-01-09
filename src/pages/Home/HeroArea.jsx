@@ -286,7 +286,8 @@ const HeroArea = () => {
   return (
     <div className="th-hero-wrapper hero-1" id="hero">
       <Swiper
-        modules={[Autoplay, EffectFade, Pagination]}
+        // modules={[Autoplay, EffectFade, Pagination]}
+        modules={[Autoplay, EffectFade]}
         effect="fade"
         slidesPerView={1}
         loop={true}
@@ -363,5 +364,3 @@ const HeroArea = () => {
 };
 
 export default HeroArea;
-
-

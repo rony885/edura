@@ -96,7 +96,7 @@ const Instructors = () => {
           data-right="30px"
           data-bottom="30px"
         >
-          <img src="assets/img/bg/breadcumb_shape_1_2.png" alt="shape" />
+          <img src="/assets/img/bg/breadcumb_shape_1_2.png" alt="shape" />
         </div>
         <div
           className="shape-mockup breadcumb-shape3 jump-reverse d-lg-block d-none"

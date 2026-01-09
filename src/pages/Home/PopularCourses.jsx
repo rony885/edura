@@ -440,98 +440,113 @@
 
 // export default PopularCourses;
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styled from "styled-components";
+import courseArray from "../../courses.js";
 
-const courses = [
-  {
-    id: 1,
-    img: "assets/img/course/course_1_1.png",
-    duration: "03 WEEKS",
-    rating: 4.0,
-    reviews: 4.7,
-    title: "Education Software and PHP and JS System Script",
-    lessons: 8,
-    students: 60,
-    level: "Beginner",
-    author: "Max Alexix",
-    offer: "Free",
-    authorImg: "assets/img/course/author.png",
-  },
-  {
-    id: 2,
-    img: "assets/img/course/course_1_2.png",
-    duration: "02 WEEKS",
-    rating: 4.0,
-    reviews: 4.7,
-    title: "Learn Figma – UI/UX Design Essential Training",
-    lessons: 9,
-    students: 50,
-    level: "Beginner",
-    author: "Kevin Perry",
-    offer: "Free",
-    authorImg: "assets/img/course/author.png",
-  },
-  {
-    id: 3,
-    img: "assets/img/course/course_1_3.png",
-    duration: "04 WEEKS",
-    rating: 4.0,
-    reviews: 4.7,
-    title: "Advanced Android 12 & Kotlin Development Course",
-    lessons: 7,
-    students: 30,
-    level: "Beginner",
-    author: "Max Alexix",
-    offer: "Free",
-    authorImg: "assets/img/course/author.png",
-  },
-  {
-    id: 4,
-    img: "assets/img/course/course_1_4.png",
-    duration: "02 WEEKS",
-    rating: 4.0,
-    reviews: 4.7,
-    title: "IT Statistics Data Science and Business Analysis",
-    lessons: 10,
-    students: 20,
-    level: "Beginner",
-    author: "Kevin Perry",
-    offer: "Free",
-    authorImg: "assets/img/course/author.png",
-  },
-  {
-    id: 1,
-    img: "assets/img/course/course_1_2.png",
-    duration: "02 WEEKS",
-    rating: 4.0,
-    reviews: 4.7,
-    title: "Learn Figma – UI/UX Design Essential Training",
-    lessons: 9,
-    students: 50,
-    level: "Beginner",
-    author: "Kevin Perry",
-    offer: "Free",
-    authorImg: "assets/img/course/author.png",
-  },
-  {
-    id: 2,
-    img: "assets/img/course/course_1_1.png",
-    duration: "03 WEEKS",
-    rating: 4.0,
-    reviews: 4.7,
-    title: "Education Software and PHP and JS System Script",
-    lessons: 8,
-    students: 60,
-    level: "Beginner",
-    author: "Max Alexix",
-    offer: "Free",
-    authorImg: "assets/img/course/author.png",
-  },
-];
+// const courses = [
+//   {
+//     id: 1,
+//     img: "assets/img/course/course_1_1.png",
+//     duration: "03 WEEKS",
+//     rating: 4.0,
+//     reviews: 4.7,
+//     title1: "Education Software and PHP and JS System Script",
+//     title2: "Education Software and PHP and JS System Script",
+//     title3: "Education Software and PHP and JS System Script",
+//     title4: "Education Software and PHP and JS System Script",
+//     title5: "Education Software and PHP and JS System Script",
+//     title6: "Education Software and PHP and JS System Script",
+//     title7: "Education Software and PHP and JS System Script",
+//     title8: "Education Software and PHP and JS System Script",
+//     title9: "Education Software and PHP and JS System Script",
+//     lessons: 8,
+//     students: 60,
+//     level: "Beginner",
+//     author: "Max Alexix",
+//     offer: "Free",
+//     authorImg: "assets/img/course/author.png",
+//   },
+//   {
+//     id: 2,
+//     img: "assets/img/course/course_1_2.png",
+//     duration: "02 WEEKS",
+//     rating: 4.0,
+//     reviews: 4.7,
+//     title: "Learn Figma – UI/UX Design Essential Training",
+//     lessons: 9,
+//     students: 50,
+//     level: "Beginner",
+//     author: "Kevin Perry",
+//     offer: "Free",
+//     authorImg: "assets/img/course/author.png",
+//   },
+//   {
+//     id: 3,
+//     img: "assets/img/course/course_1_3.png",
+//     duration: "04 WEEKS",
+//     rating: 4.0,
+//     reviews: 4.7,
+//     title: "Advanced Android 12 & Kotlin Development Course",
+//     lessons: 7,
+//     students: 30,
+//     level: "Beginner",
+//     author: "Max Alexix",
+//     offer: "Free",
+//     authorImg: "assets/img/course/author.png",
+//   },
+//   {
+//     id: 4,
+//     img: "assets/img/course/course_1_4.png",
+//     duration: "02 WEEKS",
+//     rating: 4.0,
+//     reviews: 4.7,
+//     title: "IT Statistics Data Science and Business Analysis",
+//     lessons: 10,
+//     students: 20,
+//     level: "Beginner",
+//     author: "Kevin Perry",
+//     offer: "Free",
+//     authorImg: "assets/img/course/author.png",
+//   },
+//   {
+//     id: 1,
+//     img: "assets/img/course/course_1_2.png",
+//     duration: "02 WEEKS",
+//     rating: 4.0,
+//     reviews: 4.7,
+//     title: "Learn Figma – UI/UX Design Essential Training",
+//     lessons: 9,
+//     students: 50,
+//     level: "Beginner",
+//     author: "Kevin Perry",
+//     offer: "Free",
+//     authorImg: "assets/img/course/author.png",
+//   },
+//   {
+//     id: 2,
+//     img: "assets/img/course/course_1_1.png",
+//     duration: "03 WEEKS",
+//     rating: 4.0,
+//     reviews: 4.7,
+//     title: "Education Software and PHP and JS System Script",
+//     lessons: 8,
+//     students: 60,
+//     level: "Beginner",
+//     author: "Max Alexix",
+//     offer: "Free",
+//     authorImg: "assets/img/course/author.png",
+//   },
+// ];
 
 const PopularCourses = () => {
+  const [courses, setCourses] = useState([]);
+
+  useEffect(() => {
+    setCourses(courseArray);
+  }, []);
+
   return (
     <Wrapper>
       <section
@@ -580,7 +595,15 @@ const PopularCourses = () => {
                     </div>
                     (4.7)
                   </div>
-                  <h3 className="course-title">{course.title}</h3>
+                  <h3 className="course-title">{course.title1}</h3>
+                  <h3 className="course-title">{course.title2}</h3>
+                  <h3 className="course-title">{course.title3}</h3>
+                  <h3 className="course-title">{course.title4}</h3>
+                  <h3 className="course-title">{course.title5}</h3>
+                  <h3 className="course-title">{course.title6}</h3>
+                  <h3 className="course-title">{course.title7}</h3>
+                  <h3 className="course-title">{course.title8}</h3>
+                  <h3 className="course-title">{course.title9}</h3>
                   <div className="course-meta">
                     <span>Lesson {course.lessons}</span>
                     <span>Students {course.students}+</span>

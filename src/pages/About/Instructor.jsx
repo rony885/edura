@@ -378,7 +378,7 @@
 
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay } from "swiper/modules"; // <-- fix
+import { Navigation, Autoplay } from "swiper/modules"; // <-- fix
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -446,7 +446,7 @@ const Instructor = () => {
 
         {/* Swiper Slider */}
         <Swiper
-          modules={[Navigation, Pagination, Autoplay]}
+          modules={[Navigation, Autoplay]}
           spaceBetween={30}
           slidesPerView={4}
           navigation

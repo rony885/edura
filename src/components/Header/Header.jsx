@@ -72,7 +72,7 @@ const Header = ({ toggleMenu }) => {
                       <img
                         src="/assets/img/Amin cc logo.jpeg"
                         alt="Amin CC"
-                        style={{ width: "182px", height: "44px" }}
+                        style={{ width: "50px", height: "50px" }}
                       />
                     </Link>
                   </div>
@@ -104,9 +104,9 @@ const Header = ({ toggleMenu }) => {
                             <NavLink to="/gallery">Gallery</NavLink>
                           </li>
 
-                          <li>
+                          {/* <li>
                             <NavLink to="/contact">Contact</NavLink>
-                          </li>
+                          </li> */}
                         </ul>
                       </nav>
 
@@ -121,7 +121,7 @@ const Header = ({ toggleMenu }) => {
                     </div>
                     <div className="col-auto d-none d-xl-block">
                       <div className="header-button">
-                        <button
+                        {/* <button
                           type="button"
                           className="icon-btn searchBoxToggler"
                         >
@@ -137,7 +137,7 @@ const Header = ({ toggleMenu }) => {
                         >
                           <i className="far fa-shopping-cart"></i>
                           <span className="badge">5</span>
-                        </button>
+                        </button> */}
                         <Link to="/contact" className="th-btn ml-25">
                           Contact Us <i className="fas fa-arrow-right ms-1"></i>
                         </Link>
