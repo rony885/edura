@@ -5,9 +5,9 @@
     (t(window).on("load", function () {
       t(".preloader").fadeOut(), t(".slick-slider").slick("refresh");
     }),
-    t(window).on("resize", function () {
-      t(".slick-slider").slick("refresh");
-    }),
+    // t(window).on("resize", function () {
+    //   t(".slick-slider").slick("refresh");
+    // }),
     t(".preloader").length > 0 &&
       t(".preloaderCls").each(function () {
         t(this).on("click", function (e) {

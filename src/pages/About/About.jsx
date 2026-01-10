@@ -3,8 +3,8 @@ import AboutInfo from "./AboutInfo";
 import AboutUniversity from "./AboutUniversity";
 import Counter from "./Counter";
 import Instructor from "./Instructor";
-import PopularCourses from "./PopularCourses";
-import Blog from "./Blog";
+// import PopularCourses from "./PopularCourses";
+// import Blog from "./Blog";
 
 const About = () => {
   return (
@@ -13,8 +13,8 @@ const About = () => {
       <AboutUniversity />
       <Counter />
       <Instructor />
-      <PopularCourses />
-      <Blog />
+      {/* <PopularCourses /> */}
+      {/* <Blog /> */}
     </div>
   );
 };

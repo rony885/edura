@@ -124,6 +124,7 @@ function App() {
         <Route path="/instructor-details" element={<InstructorDetails />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/contact" element={<Contact />} />
+        
         <Route path="*" element={<NotFound />} />
       </Routes>
 

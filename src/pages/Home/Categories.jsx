@@ -170,66 +170,22 @@
 
 // export default Categories;
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
+import categoriesArray from "../../categories.js";
 
 import "swiper/css";
 import "swiper/css/navigation";
 import { Link } from "react-router-dom";
 
-const categories = [
-  {
-    id: 1,
-    title: "Web Development",
-    courses: "56+ Courses",
-    icon: "/assets/img/icon/cat-1_1.svg",
-  },
-  {
-    id: 2,
-    title: "Digital Marketing",
-    courses: "50+ Courses",
-    icon: "/assets/img/icon/cat-1_2.svg",
-  },
-  {
-    id: 3,
-    title: "UI/UX Design",
-    courses: "36+ Courses",
-    icon: "/assets/img/icon/cat-1_3.svg",
-  },
-  {
-    id: 4,
-    title: "Graphic Design",
-    courses: "24+ Courses",
-    icon: "/assets/img/icon/cat-1_4.svg",
-  },
-  {
-    id: 5,
-    title: "Web Development",
-    courses: "56+ Courses",
-    icon: "/assets/img/icon/cat-1_1.svg",
-  },
-  {
-    id: 6,
-    title: "Digital Marketing",
-    courses: "50+ Courses",
-    icon: "/assets/img/icon/cat-1_2.svg",
-  },
-  {
-    id: 7,
-    title: "UI/UX Design",
-    courses: "36+ Courses",
-    icon: "/assets/img/icon/cat-1_3.svg",
-  },
-  {
-    id: 8,
-    title: "Graphic Design",
-    courses: "24+ Courses",
-    icon: "/assets/img/icon/cat-1_4.svg",
-  },
-];
-
 const Categories = () => {
+  const [categories, setcategories] = useState([]);
+
+  useEffect(() => {
+    setcategories(categoriesArray);
+  }, []);
+
   return (
     <div className="space-top">
       <div className="container">
@@ -246,8 +202,8 @@ const Categories = () => {
                   <i className="fal fa-book me-2"></i> Courses Categories
                 </span>
                 <h2 className="sec-title">Explore Top Categories</h2>
-                <Link to="/course" className="th-btn">
-                  View All Category
+                <Link to="/courses" className="th-btn">
+                  View All Courses
                   <i className="fa-regular fa-arrow-right ms-2"></i>
                 </Link>
               </div>
@@ -257,10 +213,10 @@ const Categories = () => {
             <div className="col-xl-8">
               <Swiper
                 modules={[Navigation]}
-                navigation
+                // navigation
                 spaceBetween={30}
                 breakpoints={{
-                  0: { slidesPerView: 2 },
+                  0: { slidesPerView: 1 },
                   576: { slidesPerView: 2 },
                   768: { slidesPerView: 3 },
                   1200: { slidesPerView: 4 },
@@ -275,11 +231,11 @@ const Categories = () => {
                       </div>
                       <div className="category-card_content">
                         <h3 className="category-card_title">
-                          <Link to="/course">{item.title}</Link>
+                          <Link to="/courses">{item.title}</Link>
                         </h3>
                         <p className="category-card_text">{item.courses}</p>
-                        <Link to="/course-details" className="th-btn">
-                          Learn More
+                        <Link to="/courses" className="th-btn">
+                          View Courses
                           <i className="fa-solid fa-arrow-right ms-1"></i>
                         </Link>
                       </div>

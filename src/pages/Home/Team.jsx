@@ -82,7 +82,7 @@ const Team = () => {
               </div>
               <div className="team-hover-wrap">
                 <div className="team-social">
-                  <a href="#" className="icon-btn">
+                  <a href="##" className="icon-btn">
                     <i className="far fa-plus"></i>
                   </a>
                   <div className="th-social">
@@ -142,7 +142,7 @@ const Team = () => {
               </div>
               <div className="team-hover-wrap">
                 <div className="team-social">
-                  <a href="#" className="icon-btn">
+                  <a href="##" className="icon-btn">
                     <i className="far fa-plus"></i>
                   </a>
                   <div className="th-social">
@@ -204,7 +204,7 @@ const Team = () => {
               </div>
               <div className="team-hover-wrap">
                 <div className="team-social">
-                  <a href="#" className="icon-btn">
+                  <a href="##" className="icon-btn">
                     <i className="far fa-plus"></i>
                   </a>
                   <div className="th-social">
@@ -264,7 +264,7 @@ const Team = () => {
               </div>
               <div className="team-hover-wrap">
                 <div className="team-social">
-                  <a href="#" className="icon-btn">
+                  <a href="##" className="icon-btn">
                     <i className="far fa-plus"></i>
                   </a>
                   <div className="th-social">

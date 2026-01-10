@@ -444,108 +444,34 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styled from "styled-components";
 import courseArray from "../../courses.js";
-
-// const courses = [
-//   {
-//     id: 1,
-//     img: "assets/img/course/course_1_1.png",
-//     duration: "03 WEEKS",
-//     rating: 4.0,
-//     reviews: 4.7,
-//     title1: "Education Software and PHP and JS System Script",
-//     title2: "Education Software and PHP and JS System Script",
-//     title3: "Education Software and PHP and JS System Script",
-//     title4: "Education Software and PHP and JS System Script",
-//     title5: "Education Software and PHP and JS System Script",
-//     title6: "Education Software and PHP and JS System Script",
-//     title7: "Education Software and PHP and JS System Script",
-//     title8: "Education Software and PHP and JS System Script",
-//     title9: "Education Software and PHP and JS System Script",
-//     lessons: 8,
-//     students: 60,
-//     level: "Beginner",
-//     author: "Max Alexix",
-//     offer: "Free",
-//     authorImg: "assets/img/course/author.png",
-//   },
-//   {
-//     id: 2,
-//     img: "assets/img/course/course_1_2.png",
-//     duration: "02 WEEKS",
-//     rating: 4.0,
-//     reviews: 4.7,
-//     title: "Learn Figma – UI/UX Design Essential Training",
-//     lessons: 9,
-//     students: 50,
-//     level: "Beginner",
-//     author: "Kevin Perry",
-//     offer: "Free",
-//     authorImg: "assets/img/course/author.png",
-//   },
-//   {
-//     id: 3,
-//     img: "assets/img/course/course_1_3.png",
-//     duration: "04 WEEKS",
-//     rating: 4.0,
-//     reviews: 4.7,
-//     title: "Advanced Android 12 & Kotlin Development Course",
-//     lessons: 7,
-//     students: 30,
-//     level: "Beginner",
-//     author: "Max Alexix",
-//     offer: "Free",
-//     authorImg: "assets/img/course/author.png",
-//   },
-//   {
-//     id: 4,
-//     img: "assets/img/course/course_1_4.png",
-//     duration: "02 WEEKS",
-//     rating: 4.0,
-//     reviews: 4.7,
-//     title: "IT Statistics Data Science and Business Analysis",
-//     lessons: 10,
-//     students: 20,
-//     level: "Beginner",
-//     author: "Kevin Perry",
-//     offer: "Free",
-//     authorImg: "assets/img/course/author.png",
-//   },
-//   {
-//     id: 1,
-//     img: "assets/img/course/course_1_2.png",
-//     duration: "02 WEEKS",
-//     rating: 4.0,
-//     reviews: 4.7,
-//     title: "Learn Figma – UI/UX Design Essential Training",
-//     lessons: 9,
-//     students: 50,
-//     level: "Beginner",
-//     author: "Kevin Perry",
-//     offer: "Free",
-//     authorImg: "assets/img/course/author.png",
-//   },
-//   {
-//     id: 2,
-//     img: "assets/img/course/course_1_1.png",
-//     duration: "03 WEEKS",
-//     rating: 4.0,
-//     reviews: 4.7,
-//     title: "Education Software and PHP and JS System Script",
-//     lessons: 8,
-//     students: 60,
-//     level: "Beginner",
-//     author: "Max Alexix",
-//     offer: "Free",
-//     authorImg: "assets/img/course/author.png",
-//   },
-// ];
+import categoriesArray from "../../categories.js";
 
 const PopularCourses = () => {
   const [courses, setCourses] = useState([]);
+  const [categories, setCategories] = useState([]);
+  const [activeCategory, setActiveCategory] = useState("all");
+  const [filteredCourses, setFilteredCourses] = useState([]);
 
   useEffect(() => {
     setCourses(courseArray);
+    setFilteredCourses(courseArray); // default show all courses
   }, []);
+
+  useEffect(() => {
+    setCategories(categoriesArray);
+  }, []);
+
+  // Filter courses when category changes
+  useEffect(() => {
+    if (activeCategory === "all") {
+      setFilteredCourses(courses);
+    } else {
+      const filtered = courses.filter(
+        (course) => course.category === activeCategory
+      );
+      setFilteredCourses(filtered);
+    }
+  }, [activeCategory, courses]);
 
   return (
     <Wrapper>
@@ -573,17 +499,40 @@ const PopularCourses = () => {
             </div>
           </div>
 
+          {/* Categories Filter */}
+          <div className="categories-filter mb-5 text-center">
+            <button
+              className={activeCategory === "all" ? "active" : ""}
+              onClick={() => setActiveCategory("all")}
+            >
+              All
+            </button>
+            {categories.map((cat) => (
+              <button
+                key={cat.id}
+                className={activeCategory === cat.id ? "active" : ""}
+                onClick={() => setActiveCategory(cat.id)}
+              >
+                {cat.title}
+              </button>
+            ))}
+          </div>
+
           <div className="courses-grid">
-            {courses.map((course) => (
+            {filteredCourses.map((course) => (
               <div className="course-card" key={course.id}>
                 <div className="course-img">
-                  <img src={course.img} alt={course.title} />
+                  <img
+                    src={course.img}
+                    alt={course.title}
+                    style={{ width: "400px", height: "300px" }}
+                  />
                   <span className="tag">
                     <i className="fas fa-clock"></i> {course.duration}
                   </span>
                 </div>
                 <div className="course-content">
-                  <div className="course-rating">
+                  {/* <div className="course-rating">
                     <div
                       className="star-rating"
                       role="img"
@@ -594,25 +543,52 @@ const PopularCourses = () => {
                       </span>
                     </div>
                     (4.7)
+                  </div> */}
+
+                  <h3 className="course-title fs-4">
+                    <Link to="/course-details">{course.title}</Link>
+                  </h3>
+
+                  <div className="px-2">
+                    <ul>
+                      {course.subTitle &&
+                        course.subTitle.map((item, index) => {
+                          return (
+                            <li
+                              key={index}
+                              className="course-title"
+                              style={{ fontSize: "13px" }}
+                            >
+                              {item}
+                            </li>
+                          );
+                        })}
+                    </ul>
                   </div>
-                  <h3 className="course-title">{course.title1}</h3>
-                  <h3 className="course-title">{course.title2}</h3>
-                  <h3 className="course-title">{course.title3}</h3>
-                  <h3 className="course-title">{course.title4}</h3>
-                  <h3 className="course-title">{course.title5}</h3>
-                  <h3 className="course-title">{course.title6}</h3>
-                  <h3 className="course-title">{course.title7}</h3>
-                  <h3 className="course-title">{course.title8}</h3>
-                  <h3 className="course-title">{course.title9}</h3>
-                  <div className="course-meta">
+
+                  {/* <div className="course-meta">
                     <span>Lesson {course.lessons}</span>
                     <span>Students {course.students}+</span>
                     <span>{course.level}</span>
-                  </div>
-                  <div className="course-author">
+                  </div> */}
+
+                  {/* <div className="course-author">
                     <img src={course.authorImg} alt={course.author} />
                     <span>{course.author}</span>
                     <span className="offer-tag">{course.offer}</span>
+                  </div> */}
+
+                  <div className="d-flex justify-content-between mt-4">
+                    <Link
+                      to="/course-details"
+                      className="th-btn thh-btn style2 border-dark text-dark"
+                    >
+                      View Details
+                    </Link>
+
+                    <Link to="/course-details" className="th-btn thh-btn">
+                      Enroll Now
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -625,6 +601,43 @@ const PopularCourses = () => {
 };
 
 const Wrapper = styled.section`
+  .thh-btn {
+    padding: 10px 15px !important;
+  }
+
+  /* Categories Filter */
+  .categories-filter {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+
+  .categories-filter button {
+    padding: 8px 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .categories-filter button:hover {
+    background-color: #0d5ef4; /* theme color */
+    color: #fff;
+    border-color: #0d5ef4;
+  }
+
+  .categories-filter button.active {
+    background-color: #0d5ef4; /* theme color */
+    color: #fff;
+    border-color: #0d5ef4;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
   .courses-grid {
     display: flex;
     flex-wrap: wrap;

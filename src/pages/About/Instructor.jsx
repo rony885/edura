@@ -421,20 +421,6 @@ const instructors = [
 const Instructor = () => {
   return (
     <section className="space overflow-hidden position-relative">
-      {/* Background Shapes */}
-      <div
-        className="shape-mockup team2-bg-shape1 jump-reverse d-lg-block d-none"
-        style={{ left: "-2%", top: 0, position: "absolute" }}
-      >
-        <img src="/assets/img/team/team-shape_1_1.png" alt="shape" />
-      </div>
-      <div
-        className="shape-mockup team2-bg-shape5 jump d-xxl-block d-none"
-        style={{ right: "-7%", top: "40%", position: "absolute" }}
-      >
-        <img src="/assets/img/team/team-shape_1_5.png" alt="shape" />
-      </div>
-
       <div className="container">
         {/* Title */}
         <div className="title-area text-center mb-5">

@@ -244,7 +244,7 @@
 
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, EffectFade, Pagination } from "swiper/modules";
+import { Autoplay, EffectFade } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/effect-fade";
@@ -255,7 +255,7 @@ const HeroArea = () => {
   const slides = [
     {
       bg: "/assets/img/hero/hero_bg_1_1.jpg",
-      thumb: "/assets/img/hero/hero_thumb_1_1.jpg",
+      thumb: "/assets/images/11.jpg",
       title: (
         <>
           Education Is Create Better <span className="text-theme">Future.</span>
@@ -264,7 +264,7 @@ const HeroArea = () => {
     },
     {
       bg: "/assets/img/hero/hero_bg_1_2.jpg",
-      thumb: "/assets/img/hero/hero_thumb_1_2.jpg",
+      thumb: "/assets/images/12.jpg",
       title: (
         <>
           Edura Leads To A Brighter <span className="text-theme">Future.</span>
@@ -273,7 +273,7 @@ const HeroArea = () => {
     },
     {
       bg: "/assets/img/hero/hero_bg_1_3.jpg",
-      thumb: "/assets/img/hero/hero_thumb_1_3.jpg",
+      thumb: "/assets/images/13.jpg",
       title: (
         <>
           The Worlds Best Online Education{" "}
@@ -335,7 +335,11 @@ const HeroArea = () => {
 
                   <div className="col-md-6 text-lg-end text-center">
                     <div className="hero-img1">
-                      <img src={item.thumb} alt="hero" />
+                      <img
+                        src={item.thumb}
+                        alt="hero"
+                        style={{ width: "660px", height: "660px" }}
+                      />
                     </div>
                   </div>
                 </div>

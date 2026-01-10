@@ -48,17 +48,6 @@ const Offer = () => {
           style={{ backgroundImage: "url('/assets/img/bg/cta-bg2-shape.png')" }}
         ></div>
 
-        {/* Shapes */}
-        <div className="shape-mockup cta-shape1 jump d-md-block d-none">
-          <img src="/assets/img/normal/cta_2_shape1.png" alt="shape" />
-        </div>
-        <div className="shape-mockup cta-shape2 jump-reverse d-md-block d-none">
-          <img src="/assets/img/normal/cta_2_shape2.png" alt="shape" />
-        </div>
-        <div className="shape-mockup cta-shape3 spin d-md-block d-none">
-          <img src="/assets/img/normal/cta_2_shape3.png" alt="shape" />
-        </div>
-
         <div className="container text-center">
           <div className="cta-wrap2">
             <div className="title-area text-center mb-35">

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const AboutUniversity = () => {
   return (
@@ -45,9 +46,9 @@ const AboutUniversity = () => {
           <div class="col-xl-6">
             <div class="title-area mb-35">
               <span class="sub-title">
-                <i class="fal fa-book me-2"></i> About Our University
+                <i class="fal fa-book me-2"></i> About Our Institute
               </span>
-              <h2 class="sec-title">Welcome to Edura University.</h2>
+              <h2 class="sec-title">Welcome to Aim Coaching Center.</h2>
             </div>
             <p class="mt-n2 mb-25">
               Collaboratively simplify user friendly networks after principle
@@ -101,9 +102,9 @@ const AboutUniversity = () => {
                 </div>
               </div>
             </div>
-            <a href="about.html" class="th-btn mt-40">
-              ABOUT MORE<i class="fa-regular fa-arrow-right ms-2"></i>
-            </a>
+            <Link to="/courses" class="th-btn mt-40">
+              View Courses<i class="fa-regular fa-arrow-right ms-2"></i>
+            </Link>
           </div>
         </div>
       </div>

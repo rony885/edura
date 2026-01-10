@@ -30,27 +30,7 @@ const boxesData = [
 
 const WhyChooseUs = () => {
   return (
-    <section className="why-area-1 space overflow-hidden">
-      {/* Shapes */}
-      <div
-        className="shape-mockup why-shape-1 jump"
-        data-top="10%"
-        data-left="7%"
-      >
-        <img src="/assets/img/normal/about_1_shape1.png" alt="Shape" />
-      </div>
-      <div
-        className="shape-mockup why-shape-2"
-        style={{ backgroundImage: "url('/assets/img/bg/course_bg_1.png')" }}
-      ></div>
-      <div
-        className="shape-mockup why-shape-3 jump-reverse"
-        data-bottom="25%"
-        data-right="-3%"
-      >
-        <img src="/assets/img/normal/wcu_1_shape2.png" alt="Shape" />
-      </div>
-
+    <section className="why-area-1 space overflow-hidden pb-0">
       <div className="container">
         <div className="row align-items-center">
           {/* Left Image */}
@@ -67,15 +47,15 @@ const WhyChooseUs = () => {
                   </span>{" "}
                   Active Students
                 </h5>
-                <img
+                {/* <img
                   src="/assets/img/normal/student-group_1_1.png"
                   alt="Students"
-                />
+                /> */}
               </div>
 
               <div className="text-end">
-                <Link className="th-btn mt-30" to="/contact">
-                  Get Started <i className="far fa-arrow-right ms-1"></i>
+                <Link className="th-btn mt-30" to="/about">
+                  About More <i className="far fa-arrow-right ms-1"></i>
                 </Link>
               </div>
             </div>
@@ -86,11 +66,9 @@ const WhyChooseUs = () => {
             <div className="wcu-wrap1">
               <div className="title-area mb-25">
                 <span className="sub-title">
-                  <i className="fal fa-book me-2"></i> WHY CHOOSE US
+                  <i className="fal fa-book me-2"></i> About Our Institute
                 </span>
-                <h2 className="sec-title">
-                  Thousands Of Experts Around The World Ready To Help.
-                </h2>
+                <h2 className="sec-title">Welcome to Aim Coaching Center.</h2>
                 <p className="sec-text mt-20">
                   Synergistically visualize alternative content before
                   cross-functional core. Rapidiously administra standardized
