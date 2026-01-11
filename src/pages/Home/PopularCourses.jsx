@@ -578,7 +578,7 @@ const PopularCourses = () => {
                     <span className="offer-tag">{course.offer}</span>
                   </div> */}
 
-                  <div className="d-flex justify-content-between mt-4">
+                  <div className="d-flex justify-content-between mt-4 btnn_1">
                     <Link
                       to="/course-details"
                       className="th-btn thh-btn style2 border-dark text-dark"
@@ -586,7 +586,10 @@ const PopularCourses = () => {
                       View Details
                     </Link>
 
-                    <Link to="/course-details" className="th-btn thh-btn">
+                    <Link
+                      to="/course-details"
+                      className="th-btn thh-btn btnn_2"
+                    >
                       Enroll Now
                     </Link>
                   </div>
@@ -718,6 +721,13 @@ const Wrapper = styled.section`
   @media (max-width: 576px) {
     .course-card {
       width: 100%;
+    }
+  }
+  @media (max-width: 320px) {
+    .th-btn.style2,
+    .btnn_2 {
+      /* padding: 8px 12px !important; */
+      font-size: 10px;
     }
   }
 `;

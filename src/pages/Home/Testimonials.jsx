@@ -230,6 +230,7 @@
 // export default Testimonials;
 
 import React from "react";
+import styled from "styled-components";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay } from "swiper/modules"; // ✅ import modules
 import "swiper/css";
@@ -277,98 +278,106 @@ const testimonials = [
 
 const Testimonials = () => {
   return (
-    <section
-      className="testi-area-1 overflow-hidden space-bottom"
-      style={{
-        backgroundImage: "url('/assets/img/bg/testi_bg_1.png')",
-      }}
-    >
-      {/* Background Shapes */}
-      <div
-        className="shape-mockup testi-bg-shape1 jump"
-        data-right="0"
-        data-top="50%"
+    <Wrapper>
+      <section
+        className="testi-area-1 overflow-hidden space-bottom"
+        style={{
+          backgroundImage: "url('/assets/img/bg/testi_bg_1.png')",
+        }}
       >
-        <img src="assets/img/testimonial/testi-bg-shape_1_1.png" alt="img" />
-      </div>
-      <div
-        className="shape-mockup testi-bg-shape2 spin"
-        data-left="0"
-        data-top="15%"
-      >
-        <img src="assets/img/testimonial/testi-bg-shape_1_2.png" alt="img" />
-      </div>
-
-      <div className="container">
-        {/* Title */}
-        <div className="title-area text-center mb-50">
-          <span className="sub-title">
-            <i className="fal fa-book me-2"></i> Our Students Testimonials
-          </span>
-          <h2 className="sec-title">Students Say’s About Our University</h2>
+        {/* Background Shapes */}
+        <div
+          className="shape-mockup testi-bg-shape1 jump"
+          data-right="0"
+          data-top="50%"
+        >
+          <img src="assets/img/testimonial/testi-bg-shape_1_1.png" alt="img" />
+        </div>
+        <div
+          className="shape-mockup testi-bg-shape2 spin"
+          data-left="0"
+          data-top="15%"
+        >
+          <img src="assets/img/testimonial/testi-bg-shape_1_2.png" alt="img" />
         </div>
 
-        {/* Swiper Slider */}
-        <Swiper
-          modules={[Navigation, Autoplay]}
-          spaceBetween={30}
-          slidesPerView={2}
-          navigation={true} // Arrows
-          pagination={{ clickable: true }} // Dots
-          autoplay={{ delay: 4000, disableOnInteraction: false }}
-          loop={true} // Infinite loop
-          breakpoints={{
-            992: { slidesPerView: 2 },
-            576: { slidesPerView: 1 },
-          }}
-        >
-          {testimonials.map((item) => (
-            <SwiperSlide key={item.id}>
-              <div className="testi-box">
-                {/* SVG Background */}
-                <div className="testi-box-bg-shape">
-                  <svg
-                    width="150"
-                    height="137"
-                    viewBox="0 0 150 137"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M0 9.99951C0 4.47666 4.47715 -0.000488281 10 -0.000488281H140C145.523 -0.000488281 150 4.47666 150 9.99951V10.5803C150 13.3951 148.814 16.0796 146.732 17.9747L18.8619 134.394C17.0205 136.07 14.6199 137 12.1297 137H10C4.47715 137 0 132.522 0 127V9.99951Z"
-                      fill="#0D5EF4"
-                    />
-                  </svg>
-                </div>
+        <div className="container">
+          {/* Title */}
+          <div className="title-area text-center mb-50">
+            <span className="sub-title">
+              <i className="fal fa-book me-2"></i> Our Students Testimonials
+            </span>
+            <h2 className="sec-title">Students Say’s About Our University</h2>
+          </div>
 
-                {/* Content */}
-                <div className="testi-box_content">
-                  <div className="testi-box_img">
-                    <img src={item.img} alt="Avatar" />
+          {/* Swiper Slider */}
+          <Swiper
+            modules={[Navigation, Autoplay]}
+            spaceBetween={30}
+            slidesPerView={2}
+            // navigation={true}
+            pagination={{ clickable: true }} // Dots
+            autoplay={{ delay: 4000, disableOnInteraction: false }}
+            loop={true} // Infinite loop
+            breakpoints={{
+              992: { slidesPerView: 2 },
+              576: { slidesPerView: 1 },
+              425: { slidesPerView: 1 },
+              320: { slidesPerView: 1 },
+            }}
+          >
+            {testimonials.map((item) => (
+              <SwiperSlide key={item.id}>
+                <div className="testi-box">
+                  {/* SVG Background */}
+                  <div className="testi-box-bg-shape">
+                    <svg
+                      width="150"
+                      height="137"
+                      viewBox="0 0 150 137"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0 9.99951C0 4.47666 4.47715 -0.000488281 10 -0.000488281H140C145.523 -0.000488281 150 4.47666 150 9.99951V10.5803C150 13.3951 148.814 16.0796 146.732 17.9747L18.8619 134.394C17.0205 136.07 14.6199 137 12.1297 137H10C4.47715 137 0 132.522 0 127V9.99951Z"
+                        fill="#0D5EF4"
+                      />
+                    </svg>
                   </div>
-                  <p className="testi-box_text">{item.review}</p>
-                </div>
 
-                {/* Bottom */}
-                <div className="testi-box_bottom">
-                  <div>
-                    <h3 className="testi-box_name">{item.name}</h3>
-                    <span className="testi-box_desig">{item.designation}</span>
+                  {/* Content */}
+                  <div className="testi-box_content">
+                    <div className="testi-box_img">
+                      <img src={item.img} alt="Avatar" />
+                    </div>
+                    <p className="testi-box_text">{item.review}</p>
                   </div>
-                  <div className="testi-box_review">
-                    {[...Array(5)].map((_, i) => (
-                      <i key={i} className="fa-solid fa-star-sharp"></i>
-                    ))}{" "}
-                    ({item.rating})
+
+                  {/* Bottom */}
+                  <div className="testi-box_bottom">
+                    <div>
+                      <h3 className="testi-box_name">{item.name}</h3>
+                      <span className="testi-box_desig">
+                        {item.designation}
+                      </span>
+                    </div>
+                    <div className="testi-box_review">
+                      {[...Array(5)].map((_, i) => (
+                        <i key={i} className="fa-solid fa-star-sharp"></i>
+                      ))}{" "}
+                      ({item.rating})
+                    </div>
                   </div>
                 </div>
-              </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
-      </div>
-    </section>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </section>
+    </Wrapper>
   );
 };
+
+const Wrapper = styled.section``;
 
 export default Testimonials;

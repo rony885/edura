@@ -220,17 +220,20 @@ const Courses = () => {
                               </Link>
                             </div> */}
 
-                            <div className="d-flex justify-content-between mt-4">
+                            <div
+                              className="d-flex justify-content-between mt-4"
+                              style={{ marginBottom: "20px" }}
+                            >
                               <Link
                                 to="/course-details"
-                                className="th-btn thh-btn style2 border-dark text-dark"
+                                className="th-btn thh-btn style2 border-dark text-dark mb-4"
                               >
                                 View Details
                               </Link>
 
                               <Link
                                 to="/course-details"
-                                className="th-btn thh-btn"
+                                className="th-btn thh-btn mb-4"
                               >
                                 Enroll Now
                               </Link>
