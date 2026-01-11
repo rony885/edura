@@ -236,13 +236,37 @@ const Footer = () => {
   );
 };
 
+// const Wrapper = styled.section`
+//   @media (max-width: 320px) {
+//     .privacy_terms,
+//     .footer-links li a {
+//       text-align: center;
+//       display: flex;
+//       justify-content: center
+//     }
+//   }
+// `;
+
 const Wrapper = styled.section`
-  @media (max-width: 320px) {
-    .privacy_terms,
-    .footer-links li a {
-      text-align: center;
+  @media (max-width: 576px) { /* small screens */
+    .privacy_terms {
+      text-align: center !important;
+    }
+
+    .privacy_terms .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 8px; 
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .privacy_terms .footer-links li {
+      margin: 0;
     }
   }
 `;
+
 
 export default Footer;

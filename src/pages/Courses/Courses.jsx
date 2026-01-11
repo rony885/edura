@@ -220,7 +220,7 @@ const Courses = () => {
                               </Link>
                             </div> */}
 
-                            <div
+                            {/* <div
                               className="d-flex justify-content-between mt-4"
                               style={{ marginBottom: "20px" }}
                             >
@@ -234,6 +234,24 @@ const Courses = () => {
                               <Link
                                 to="/course-details"
                                 className="th-btn thh-btn mb-4"
+                              >
+                                Enroll Now
+                              </Link>
+                            </div> */}
+                            <div
+                              className="d-flex justify-content-between mt-4 course-action"
+                              style={{ marginBottom: "20px" }}
+                            >
+                              <Link
+                                to="/course-details"
+                                className="th-btn thh-btn style2 border-dark text-dark"
+                              >
+                                View Details
+                              </Link>
+
+                              <Link
+                                to="/course-details"
+                                className="th-btn thh-btn"
                               >
                                 Enroll Now
                               </Link>
@@ -330,7 +348,10 @@ const Courses = () => {
                               <div className="offer-tag">{course.offer}</div>
                             </div> */}
 
-                            <div className="d-flex justify-content-between mt-4">
+                            <div
+                              className="d-flex justify-content-between mt-4 course-action"
+                              style={{ marginBottom: "20px" }}
+                            >
                               <Link
                                 to="/course-details"
                                 className="th-btn thh-btn style2 border-dark text-dark"
@@ -545,19 +566,21 @@ const Wrapper = styled.section`
   .categories-filter {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: start;
     gap: 10px;
     margin-bottom: 30px;
   }
 
   .categories-filter button {
     padding: 8px 20px;
-    border: 1px solid #ddd;
+    border: 1px solid #333;
     border-radius: 5px;
     background-color: #fff;
     color: #333;
     font-size: 14px;
     cursor: pointer;
+    font-weight: 700;
+    font-size: 18px;
     transition: all 0.3s ease;
   }
 
@@ -572,6 +595,10 @@ const Wrapper = styled.section`
     color: #fff;
     border-color: #0d5ef4;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .course-action {
+    margin-bottom: 20px !important;
   }
 `;
 

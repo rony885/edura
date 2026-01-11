@@ -442,251 +442,12 @@
 
 // export default FetauredEvents;
 
-// import React from "react";
-
-// import styled from 'styled-components';
-// import Slider from "react-slick";
-// import "slick-carousel/slick/slick.css";
-// import "slick-carousel/slick/slick-theme.css";
-
-// // Event data
-// const events = [
-//   {
-//     id: 1,
-//     img: "assets/img/event/event_img-1.png",
-//     authorImg: "assets/img/event/event-author1.png",
-//     authorName: "David Smith",
-//     authorDesig: "Chief - Executive",
-//     location: "259, NewYork",
-//     time: "08:00 am - 10:00 am",
-//     title: "What Soul Can Tech Us About Web Design",
-//     link: "event-details.html",
-//   },
-//   {
-//     id: 2,
-//     img: "assets/img/event/event_img-2.png",
-//     authorImg: "assets/img/event/event-author2.png",
-//     authorName: "Adam Jhon",
-//     authorDesig: "Chief - Executive",
-//     location: "Hilton, NewYork",
-//     time: "10:00 am - 11:00 am",
-//     title: "Embrace the world of online education",
-//     link: "event-details.html",
-//   },
-//   {
-//     id: 3,
-//     img: "assets/img/event/event_img-3.png",
-//     authorImg: "assets/img/event/event-author3.png",
-//     authorName: "Michael Rich",
-//     authorDesig: "Chief - Executive",
-//     location: "147, Green Road",
-//     time: "11:00 am - 12:00 pm",
-//     title: "Gain insights into how parents can support",
-//     link: "event-details.html",
-//   },
-//     {
-//     id: 1,
-//     img: "assets/img/event/event_img-1.png",
-//     authorImg: "assets/img/event/event-author1.png",
-//     authorName: "David Smith",
-//     authorDesig: "Chief - Executive",
-//     location: "259, NewYork",
-//     time: "08:00 am - 10:00 am",
-//     title: "What Soul Can Tech Us About Web Design",
-//     link: "event-details.html",
-//   },
-//   {
-//     id: 2,
-//     img: "assets/img/event/event_img-2.png",
-//     authorImg: "assets/img/event/event-author2.png",
-//     authorName: "Adam Jhon",
-//     authorDesig: "Chief - Executive",
-//     location: "Hilton, NewYork",
-//     time: "10:00 am - 11:00 am",
-//     title: "Embrace the world of online education",
-//     link: "event-details.html",
-//   },
-//   {
-//     id: 3,
-//     img: "assets/img/event/event_img-3.png",
-//     authorImg: "assets/img/event/event-author3.png",
-//     authorName: "Michael Rich",
-//     authorDesig: "Chief - Executive",
-//     location: "147, Green Road",
-//     time: "11:00 am - 12:00 pm",
-//     title: "Gain insights into how parents can support",
-//     link: "event-details.html",
-//   },
-//   // Add the rest of your events here...
-// ];
-
-// // Custom Prev Arrow
-// const PrevArrow = ({ className, style, onClick }) => (
-//   <button
-//     className={`${className} custom-arrow prev-arrow`}
-//     style={{ ...style }}
-//     onClick={onClick}
-//   >
-//     <i className="fas fa-chevron-left"></i>
-//   </button>
-// );
-
-// // Custom Next Arrow
-// const NextArrow = ({ className, style, onClick }) => (
-//   <button
-//     className={`${className} custom-arrow next-arrow`}
-//     style={{ ...style }}
-//     onClick={onClick}
-//   >
-//     <i className="fas fa-chevron-right"></i>
-//   </button>
-// );
-
-// const FeaturedEvents = () => {
-//   const settings = {
-//     dots: false,
-//     infinite: true,
-//     speed: 500,
-//     slidesToShow: 3,
-//     slidesToScroll: 1,
-//     arrows: true,
-//     nextArrow: <NextArrow />,
-//     prevArrow: <PrevArrow />,
-//     responsive: [
-//       {
-//         breakpoint: 1200,
-//         settings: { slidesToShow: 3 },
-//       },
-//       {
-//         breakpoint: 992,
-//         settings: { slidesToShow: 2 },
-//       },
-//       {
-//         breakpoint: 768,
-//         settings: { slidesToShow: 1 },
-//       },
-//     ],
-//   };
-
-//   return (
-//     <Wrapper>
-//     <section
-//       className="space"
-//       style={{ backgroundImage: "url('/assets/img/bg/event-bg_1.png')" }}
-//     >
-//       <div className="shape-mockup event-shape1 jump" data-top="0" data-left="-60px">
-//         <img src="assets/img/team/team-shape_1_1.png" alt="img" />
-//       </div>
-
-//       <div className="container">
-//         <div className="title-area text-center">
-//           <span className="sub-title">
-//             <i className="fal fa-book me-2"></i> Featured Events
-//           </span>
-//           <h2 className="sec-title">Our Upcoming Events</h2>
-//         </div>
-
-//         <Slider {...settings} className="event-slider-1">
-//           {events.map((event) => (
-//             <div key={event.id} className="event-card-slide">
-//               <div className="event-card">
-//                 <div className="event-card_img" data-mask-src="assets/img/event/event_img-shape.png">
-//                   <img src={event.img} alt="event" />
-//                 </div>
-//                 <div className="event-card_content">
-//                   <div className="event-author">
-//                     <div className="avater">
-//                       <img src={event.authorImg} alt="author" />
-//                     </div>
-//                     <div className="details">
-//                       <span className="author-name">{event.authorName}</span>
-//                       <p className="author-desig">{event.authorDesig}</p>
-//                     </div>
-//                   </div>
-//                   <div className="event-meta">
-//                     <p>
-//                       <i className="fal fa-location-dot"></i> {event.location}
-//                     </p>
-//                     <p>
-//                       <i className="fal fa-clock"></i> {event.time}
-//                     </p>
-//                   </div>
-//                   <h3 className="event-card_title">
-//                     <a href={event.link}>{event.title}</a>
-//                   </h3>
-//                   <div className="event-card_bottom">
-//                     <a href={event.link} className="th-btn">
-//                       View Event <i className="far fa-arrow-right ms-1"></i>
-//                     </a>
-//                   </div>
-//                   <div className="event-card-shape jump">
-//                     <img src="assets/img/event/event-box-shape1.png" alt="img" />
-//                   </div>
-//                 </div>
-//               </div>
-//             </div>
-//           ))}
-//         </Slider>
-//       </div>
-//     </section>
-//     </Wrapper>
-//   );
-// };
-
-// const Wrapper = styled.section`
-// .event-card-slide {
-//   padding: 0 15px; /* Gap between slides */
-// }
-
-// .event-slider-1 .slick-slide {
-//   display: flex;
-//   justify-content: center;
-// }
-
-// .custom-arrow {
-//   background: #fff;
-//   border: none;
-//   border-radius: 50%;
-//   width: 40px;
-//   height: 40px;
-//   z-index: 10;
-//   box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-// }
-
-// .prev-arrow {
-//   left: -20px;
-// }
-
-// .next-arrow {
-//   right: -20px;
-// }
-
-// .custom-arrow i {
-//   font-size: 16px;
-//   color: #000;
-// }
-
-// .event-card {
-//   background: #fff;
-//   border-radius: 15px;
-//   overflow: hidden;
-//   box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-//   transition: transform 0.3s ease;
-// }
-
-// .event-card:hover {
-//   transform: translateY(-5px);
-// }
-
-// `;
-
-// export default FeaturedEvents;
-
 import React from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
+import { Link } from "react-router-dom";
 
 // Custom Arrow Buttons using styled-components
 const ArrowButton = styled.button`
@@ -805,6 +566,8 @@ const FeaturedEvents = () => {
       { breakpoint: 1200, settings: { slidesToShow: 2 } },
       { breakpoint: 768, settings: { slidesToShow: 1 } },
       { breakpoint: 425, settings: { slidesToShow: 1 } },
+      { breakpoint: 375, settings: { slidesToShow: 1 } },
+      { breakpoint: 320, settings: { slidesToShow: 1 } },
     ],
   };
 
@@ -826,7 +589,7 @@ const FeaturedEvents = () => {
             {events.map((event) => (
               <div key={event.id} className="event-slide">
                 <div className="event-card">
-                  <div className="event-card_img">
+                  <div className="event-card_img rounded-4">
                     <img src={event.img} alt={event.title} />
                   </div>
                   <div className="event-card_content">
@@ -848,12 +611,12 @@ const FeaturedEvents = () => {
                       </p>
                     </div>
                     <h3 className="event-card_title">
-                      <a href="event-details.html">{event.title}</a>
+                      <Link to="/event-details">{event.title}</Link>
                     </h3>
                     <div className="event-card_bottom">
-                      <a href="event-details.html" className="th-btn">
+                      <Link to="/event-details" className="th-btn">
                         View Event <i className="far fa-arrow-right ms-1"></i>
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -868,13 +631,17 @@ const FeaturedEvents = () => {
 
 const Wrapper = styled.section`
   .event-slide {
-    padding: 0 15px; /* horizontal gap */
+    padding: 0 35px; /* 10px total gap */
   }
 
   .event-slider .slick-list {
-    margin: 0 -15px; /* fixes gap on edges */
+    margin: 0 -5px; /* fix edge spacing */
+  }
+  @media (max-width: 375px) {
+    .event-card_title a {
+      font-size: 15px;
+    }
   }
 `;
 
 export default FeaturedEvents;
-

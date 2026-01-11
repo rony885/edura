@@ -623,7 +623,8 @@ const Wrapper = styled.section`
     border-radius: 5px;
     background-color: #fff;
     color: #333;
-    font-size: 14px;
+    font-size: 18px;
+    font-weight: 700;
     cursor: pointer;
     transition: all 0.3s ease;
   }
